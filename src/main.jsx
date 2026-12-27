@@ -29,7 +29,7 @@ function App() {
     <main id="top">
       <header>
         <h1>{p.role} building private cloud and container platforms</h1>
-        <p>I’m {p.name}, based in {p.place}, with 2+ years of experience deploying and automating infrastructure with OpenStack, Docker, Linux and Python.</p>
+        <p>I’m {p.name}, a Cloud AI Engineer based in {p.place}, with 2+ years of experience deploying and automating cloud infrastructure. I work with OpenStack, Docker, Linux and Python, and contribute to AI/ML and LLM solutions.</p>
         <a className="btn" href="resume.pdf" download="Heena_Yasmin_Resume.pdf">Download resume</a>
         <a className="btn alt" href={'mailto:' + p.email}>Email me</a>
         <div className="stats"><div><b>2+</b>years in cloud engineering</div><div><b>MCA</b>Master of Computer Applications</div></div>
@@ -63,7 +63,7 @@ function App() {
       </section>
       <section>
         <h2>About me</h2>
-        <p>I studied biotechnology before completing a Master of Computer Applications, and now work on cloud infrastructure and AI. I’m interested in AI infrastructure, MLOps and cloud-native technology.</p>
+        <p>With a background in biotechnology and a Master of Computer Applications, I now work as a Cloud AI Engineer, combining cloud infrastructure, automation and AI. I’m especially interested in AI infrastructure, MLOps and building reliable cloud-native platforms.</p>
         <h3>Education</h3>
         <p>Master of Computer Applications, IGNOU, 2022 to 2024<br />B.Sc. in Biotechnology, Chandigarh University, 2015 to 2018</p>
         <h3>Achievement</h3><p>Showcased an application at AI Summit 2026.</p>
